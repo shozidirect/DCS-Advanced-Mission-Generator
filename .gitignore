@@ -1,0 +1,7 @@
+release/SmokeTest.exe
+tests/SmokeTest.exe
+*.user
+*.suo
+obj/
+bin/
+
